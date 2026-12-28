@@ -1121,56 +1121,6 @@
       ],
       "warnings": []
     },
-    "816169216": {
-      "repo_id": 1475003597,
-      "repo": "Tsudakawa/WonderSwan-WonderSwan-Color-game-bub-core-",
-      "release_id": 464384157,
-      "release_tag": "1.0.1",
-      "release_url": "https://github.com/Tsudakawa/WonderSwan-WonderSwan-Color-game-bub-core-/releases/tag/1.0.1",
-      "published_at": "2026-12-01T07:00:21Z",
-      "allow_legacy": false,
-      "asset_id": 816169216,
-      "asset_name": "gamebub.zip",
-      "asset_size": 613656,
-      "asset_sha256": "3b21ca3679d112d585ecaa970d0b78dea7448ddfb180326f8416c9a60356ae6b",
-      "asset_updated_at": "2026-12-01T06:52:36Z",
-      "download_url": "https://github.com/Tsudakawa/WonderSwan-WonderSwan-Color-game-bub-core-/releases/download/1.0.1/gamebub.zip",
-      "scanned_at": "2026-12-15T23:28:47Z",
-      "cores": [
-        {
-          "id": "Toadym.wonderswan",
-          "name": "WonderSwan",
-          "author": "MiSTer / Toady M",
-          "description": null,
-          "version": "1.0.1",
-          "release_date": null,
-          "url": null,
-          "license": null,
-          "min_firmware": "1.1.0-beta.4",
-          "targets": [
-            "gamebub_rev4"
-          ],
-          "bitstreams": {
-            "gamebub_rev4": {
-              "filename": "wonderswan_rev4.bit",
-              "header": {
-                "design": "top_handheld;COMPRESS=TRUE;UserID=B0100004;Version=2018.2;GitRev=",
-                "part": "7a100tcsg324",
-                "date": "2026/11/30",
-                "time": "21:37:17",
-                "bitstream_length": 2233952,
-                "user_id": "B0100004",
-                "git_rev": null,
-                "fw_hash": null
-              }
-            }
-          },
-          "core_path": "cores/Toadym.wonderswan",
-          "zip_layout": "cores/<id>"
-        }
-      ],
-      "warnings": []
-    },
     "820435878": {
       "repo_id": 1480176973,
       "repo": "yankaihero/gamebub-m72",
@@ -2327,6 +2277,56 @@
             }
           },
           "core_path": "cores/ToadyM.PcEngineCD",
+          "zip_layout": "cores/<id>"
+        }
+      ],
+      "warnings": []
+    },
+    "956037678": {
+      "repo_id": 1475003597,
+      "repo": "Tsudakawa/WonderSwan-WonderSwan-Color-game-bub-core-",
+      "release_id": 500320638,
+      "release_tag": "1.0.2",
+      "release_url": "https://github.com/Tsudakawa/WonderSwan-WonderSwan-Color-game-bub-core-/releases/tag/1.0.2",
+      "published_at": "2026-12-28T03:50:16Z",
+      "allow_legacy": false,
+      "asset_id": 956037678,
+      "asset_name": "WonderSwan_GameBub.zip",
+      "asset_size": 639312,
+      "asset_sha256": "c2c1dc931ea0cc4dc47777b6582d32f7de58b4c8a4e21cfc5f15b33059eeb97e",
+      "asset_updated_at": "2026-12-28T03:48:47Z",
+      "download_url": "https://github.com/Tsudakawa/WonderSwan-WonderSwan-Color-game-bub-core-/releases/download/1.0.2/WonderSwan_GameBub.zip",
+      "scanned_at": "2026-12-28T08:54:02Z",
+      "cores": [
+        {
+          "id": "Toadym.wonderswan",
+          "name": "WonderSwan",
+          "author": "MiSTer / Toady M",
+          "description": null,
+          "version": "1.0.2",
+          "release_date": null,
+          "url": null,
+          "license": null,
+          "min_firmware": "1.1.0-beta.4",
+          "targets": [
+            "gamebub_rev4"
+          ],
+          "bitstreams": {
+            "gamebub_rev4": {
+              "filename": "wonderswan_rev4.bit",
+              "header": {
+                "design": "top_handheld;COMPRESS=TRUE;UserID=B0100004;Version=2018.2;GitRev=",
+                "part": "7a100tcsg324",
+                "date": "2026/12/27",
+                "time": "18:33:39",
+                "bitstream_length": 2148964,
+                "user_id": "B0100004",
+                "git_rev": null,
+                "fw_hash": null
+              }
+            }
+          },
+          "core_path": "cores/Toadym.wonderswan",
           "zip_layout": "cores/<id>"
         }
       ],
